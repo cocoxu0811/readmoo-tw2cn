@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隐私政策 - 读墨繁转简</title>
+  <style>
+    body {
+      max-width: 680px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.8;
+      color: #333;
+    }
+    h1 { color: #064e3b; font-size: 24px; }
+    h2 { color: #065f46; font-size: 18px; margin-top: 32px; }
+    p, li { font-size: 15px; }
+    .update { color: #6b7280; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h1>隐私政策 - 读墨繁转简</h1>
+  <p class="update">最后更新日期：2026 年 3 月 1 日</p>
+
+  <h2>概述</h2>
+  <p>「读墨繁转简」是一款将 Readmoo 读墨网站上繁体中文转换为简体中文的 Chrome 浏览器扩展。我们高度重视用户隐私，本扩展的设计原则是<strong>不收集、不存储、不传输任何用户数据</strong>。</p>
+
+  <h2>数据收集</h2>
+  <p>本扩展<strong>不收集任何个人信息或用户数据</strong>，包括但不限于：</p>
+  <ul>
+    <li>个人身份信息（姓名、邮箱、账号等）</li>
+    <li>浏览历史或阅读记录</li>
+    <li>页面内容或书籍文本</li>
+    <li>Cookies 或登录凭据</li>
+    <li>设备信息或 IP 地址</li>
+  </ul>
+
+  <h2>数据存储</h2>
+  <p>本扩展仅使用 <code>chrome.storage.local</code> 在本地存储一个布尔值（转换功能的开关状态）。该数据完全存储在用户浏览器本地，不会被传输至任何外部服务器。</p>
+
+  <h2>网络请求</h2>
+  <p>本扩展<strong>不发起任何网络请求</strong>。所有繁简转换均在浏览器本地完成，使用内置的 OpenCC 转换引擎，无需联网。</p>
+
+  <h2>运行范围</h2>
+  <p>本扩展仅在 <code>*.readmoo.com</code> 域名下的网页中运行，不会影响其他网站。</p>
+
+  <h2>第三方服务</h2>
+  <p>本扩展不使用任何第三方分析、广告或追踪服务。</p>
+
+  <h2>权限说明</h2>
+  <ul>
+    <li><strong>storage</strong>：用于本地保存开关状态</li>
+    <li><strong>activeTab</strong>：用于访问当前标签页</li>
+    <li><strong>scripting</strong>：用于将转换脚本注入阅读器页面的 iframe 中</li>
+    <li><strong>host_permissions (readmoo.com)</strong>：限定扩展仅在读墨网站运行</li>
+  </ul>
+
+  <h2>变更通知</h2>
+  <p>如果本隐私政策发生变更，我们会在此页面更新。</p>
+
+  <h2>联系方式</h2>
+  <p>如有任何问题或疑虑，请通过 Chrome Web Store 的扩展页面留言。</p>
+</body>
+</html>
